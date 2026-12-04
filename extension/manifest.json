@@ -1,0 +1,40 @@
+{
+  "manifest_version": 3,
+  "name": "Nudge",
+  "version": "0.1.0",
+  "description": "Comment to code. Click an element, describe the change, Claude Code makes it.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "tabs"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
+  "action": {
+    "default_title": "Nudge: comment on this page (Alt+C)"
+  },
+  "commands": {
+    "toggle": {
+      "suggested_key": {
+        "default": "Alt+C"
+      },
+      "description": "Open Nudge on this page"
+    }
+  },
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAmwIzPWVEIg9QB8PG/TYm71iULYUpbiRz3Q3ZM2M2US0jGF+emJtpFkHF6izgaknSv4iS1a1kzWKlYZEGGZtTr4Os9wSaAhBDqCa/1wtQcRvqrw9/3JvI4ohSrOr9fhJEoNuv4e8CRqYZwDeKqKen1avjTWBDmXv9hOQnN/ppuhCwbMEvGL3gi8QlTt/+ilYey2zqBzgmb8Uczz/ZlxOz5kE+0KnrT2bP0azoGnd8la6URPkrDXsX5Cd7L6nZxb/QUcy0eUJNqmsrFZMpKb+pxwsvEz3AgPQctPV/UlRABa+FqDblxi48QvTfHeCOVp5t1wyWYY5yyKQH1BXmU/p1iwIDAQAB"
+}
